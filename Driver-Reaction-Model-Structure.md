@@ -1,7 +1,7 @@
 The **D**river **Rea**ction **M**odel is built from several components that work together to best simulate the behaviour and specific reactions of a human driver inside the simulation framework. The following should give a good overview about the different parts of the module as well as how they interact.
 
 ## DReaM Modules
-(TODO: add updated/finished UML Diagram & shortly discribe it.)
+
 ### Interpreters
 Here, the perceived information is interpreted according to different categories. Based on the interpretation status, the current situation is analyzed and a situation awareness is built up.
 
