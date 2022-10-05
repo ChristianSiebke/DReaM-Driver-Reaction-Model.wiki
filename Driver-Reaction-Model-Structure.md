@@ -1,10 +1,10 @@
 The **D**river **Rea**ction **M**odel is built from several components that work together to best simulate the behaviour and specific reactions of a human driver inside the simulation framework. The following should give a good overview about the different parts of the module as well as how they interact.
 
 ## DReaM Modules
-![](https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki/DReaM_Structure.png)
+![](https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki.DReaM_Structure.png)
 [[https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki.DReaM_Structure.png|alt=octocat]]
 
-https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki.git
+
 
 ### Interpreters
 Here, the perceived information is interpreted according to different categories. Based on the interpretation status, the current situation is analyzed and a situation awareness is built up.
