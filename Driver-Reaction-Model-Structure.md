@@ -6,7 +6,7 @@ The **D**river **Rea**ction **M**odel is built from several components that work
 # DReaM Modules
 
 
-##Perception Sensor
+## Perception 
 This component perceives all the information from the surrounding agents as well as the information from the ego agent. Algorithm based on ray tracing (hidden agents are not perceived). In addtion, the infrastructure (road network and traffic signs) is perceived (implementation of own infrastructure representation).  
 
 ## Processing
