@@ -2,9 +2,9 @@ The **D**river **Rea**ction **M**odel is built from several components that work
 
 ## DReaM Modules
 ![](https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki/DReaM_Structure.png)
-[[https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki/DReaM_Structure.png|alt=octocat]]
+[[https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki.DReaM_Structure.png|alt=octocat]]
 
-
+https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki.git
 
 ### Interpreters
 Here, the perceived information is interpreted according to different categories. Based on the interpretation status, the current situation is analyzed and a situation awareness is built up.
