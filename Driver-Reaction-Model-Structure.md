@@ -1,8 +1,12 @@
 The **D**river **Rea**ction **M**odel is built from several components that work together to best simulate the behaviour and specific reactions of a human driver inside the simulation framework. The following should give a good overview about the different parts of the module as well as how they interact.
 
+# Structure DReaM
+![DReaM_Structure](https://user-images.githubusercontent.com/66665605/194073482-98cf8099-fe9a-4d9c-a4d4-1a506bccca5e.png)
+
+
+ 
 ## DReaM Modules
-![](https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki.DReaM_Structure.png)
-[[https://github.com/ChristianSiebke/DReaM-Driver-Reaction-Model.wiki.DReaM_Structure.png|alt=octocat]]
+
 
 
 
