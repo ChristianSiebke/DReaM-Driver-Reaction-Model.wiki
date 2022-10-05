@@ -3,10 +3,15 @@ The **D**river **Rea**ction **M**odel is built from several components that work
 ## DReaM Modules
 (TODO: add updated/finished UML Diagram & shortly discribe it.)
 ### Interpreters
+Here, the perceived information is interpreted according to different categories. Based on the interpretation status, the current situation is analyzed and a situation awareness is built up.
 
-#### Collision Interpreter
+#### CollisionInterpreter
+Analyze the current collision status. Is a collision imminent?
 
-#### Crossing Info Interpreter
+#### ConflictSituationInterpreter
+Does the ego agent have a conflict situation with the observed agent? Does the trajectories will intersect?
+
+#### ConflictSituationInterpreter
 
 #### Following Interpreter
 
