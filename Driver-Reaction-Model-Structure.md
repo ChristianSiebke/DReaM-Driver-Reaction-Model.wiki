@@ -3,29 +3,37 @@ The **D**river **Rea**ction **M**odel is built from several components that work
 # Structure DReaM
 ![DReaM_Structure](https://user-images.githubusercontent.com/66665605/194073482-98cf8099-fe9a-4d9c-a4d4-1a506bccca5e.png)
 
-
- 
 ## DReaM Modules
 
+### Perception Sensor
+This component perceives all the information from the surrounding agents as well as the information from the ego agent. Algorithm based on ray tracing (hidden agents are not perceived). In addtion, the infrastructure (road network and traffic signs) is perceived (implementation of own infrastructure representation).  
 
+### CognitiveMap
+The cognitive map represents the current situation. All information is stored and interpreted here. In addition, the reaction time is also modeled here. 
 
-
-### Interpreters
+#### Interpreters
 Here, the perceived information is interpreted according to different categories. Based on the interpretation status, the current situation is analyzed and a situation awareness is built up.
 
-#### CollisionInterpreter
+##### CollisionInterpreter
 Analyze the current collision status. Is a collision imminent?
 
-#### ConflictSituationInterpreter
-Does the ego agent have a conflict situation with the observed agent? Does the trajectories will intersect?
+##### ConflictSituationInterpreter
+Does the ego agent have a conflict situation with a observed agent? Does their trajectories will intersect?
 
-#### ConflictSituationInterpreter
+##### CrossingInfoInterpreter
+Here the current junction phase of the ego agent is determined. 
 
-#### Following Interpreter
+##### FollowingInterpreter
+Does the ego agent follow a leading agent?
 
-#### Right of Way Interpreter
+##### RightOfWayInterpreter
+This interpreter determines the right of way situation
 
-#### World Interpreter
+##### TargetLaneInterpreter
+Determines the next lane to reach the target.
+
+##### TargetVelocityCalculation
+Determines the target velocity of the current phase.
 
 ### Gaze Movement
 
@@ -34,7 +42,7 @@ Does the ego agent have a conflict situation with the observed agent? Does the t
 ### Navigation
 Agents use their navigation module to determine their path in the simulated environment. Therefore it uses information from the `WorldRepresentation` as well as the `Route` and `Waypoints` imported from the `scenario.xosc` file. With every timestep, it is checked wether or not the current navigation goal is already set. If not, the shortest path to the next waypoint is calculated and an updated navigation decision is provided.
 
-### CognitiveMap
+
 
 ### TrafficSignMemory
 
