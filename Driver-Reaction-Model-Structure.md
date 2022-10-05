@@ -3,11 +3,13 @@ The **D**river **Rea**ction **M**odel is built from several components that work
 # Structure DReaM
 ![DReaM_Structure](https://user-images.githubusercontent.com/66665605/194073482-98cf8099-fe9a-4d9c-a4d4-1a506bccca5e.png)
 
-## DReaM Modules
+# DReaM Modules
 
-### Perception Sensor
+
+##Perception Sensor
 This component perceives all the information from the surrounding agents as well as the information from the ego agent. Algorithm based on ray tracing (hidden agents are not perceived). In addtion, the infrastructure (road network and traffic signs) is perceived (implementation of own infrastructure representation).  
 
+## Processing
 ### CognitiveMap
 The cognitive map represents the current situation. All information is stored and interpreted here. In addition, the reaction time is also modeled here. 
 
@@ -35,12 +37,12 @@ Determines the next lane to reach the target.
 ##### TargetVelocityCalculation
 Determines the target velocity of the current phase.
 
+## Decision
 ### Gaze Movement
+### Lateral Decision
+### Longitudinal Decision
 
-### Action Decision
-
-### Navigation
-Agents use their navigation module to determine their path in the simulated environment. Therefore it uses information from the `WorldRepresentation` as well as the `Route` and `Waypoints` imported from the `scenario.xosc` file. With every timestep, it is checked wether or not the current navigation goal is already set. If not, the shortest path to the next waypoint is calculated and an updated navigation decision is provided.
+## Action Implementation
 
 
 
@@ -56,16 +58,15 @@ Agents use their navigation module to determine their path in the simulated envi
 ### What happens every timestep?
 For reasons of clarity, a rough overview throughout a single agent's actions are considered.
 * sensor converts and integrates information into an internal road network structure
-* sensor provides information visible/tetectable for the agent
+* sensor provides information visible/detectable for the agent
 * information is forwarded to the main components of DReaM 
 * environment informations are interpreted and processed
-* calculated and applied to the agent are:
-TODO: korrekte namen!  
-   * target acceleration 
-   * lateraler versatz
-   * differenzwinkel
-   * turning indicator state
-   * break status
+* decicions are made based on the interpretation status:
+  
+   * Gaze state
+   * lateral decision (lateral displacement, indicator state ..)
+   * longitudinal dicision (acceleration)
+
 
 ### Simulation finish 
 * Information stored in the `AgentStateRecorder` is written to `DReaMOutput.xml`
