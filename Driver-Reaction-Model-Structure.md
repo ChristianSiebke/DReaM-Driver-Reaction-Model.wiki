@@ -2,6 +2,10 @@ The **D**river **Rea**ction **M**odel is built from several components that work
 
 ## DReaM Modules
 
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+
+
+
 ### Interpreters
 Here, the perceived information is interpreted according to different categories. Based on the interpretation status, the current situation is analyzed and a situation awareness is built up.
 
