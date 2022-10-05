@@ -46,16 +46,16 @@ Determines the target velocity of the current phase.
 
 
 
-### TrafficSignMemory
 
-## A simplified walk-through through the simulation
 
-### Simulation start up
+# A simplified walk-through through the simulation
+
+## Simulation start up
 * import configuration files and convert the information
 * build a representation of the 'world' described by them
 * spawn agents according to the scenario's given rules
 
-### What happens every timestep?
+## What happens every timestep?
 For reasons of clarity, a rough overview throughout a single agent's actions are considered.
 * sensor converts and integrates information into an internal road network structure
 * sensor provides information visible/detectable for the agent
