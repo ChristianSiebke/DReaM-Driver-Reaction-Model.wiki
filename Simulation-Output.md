@@ -57,7 +57,7 @@ It contains:
 
 ### Further Use
 The output file DReaM can be analyzed in terms of important events and metadata, e.g. when creating a critical situation possibly leading to a crash in certain circumstances. To further enhance the means of result evaluation, it can be useful to generate a graphic representation of the results, combined with the general `simulationOutput.xml` file to create a comprehensive and clear representation of rather complex traffic situations.  
-The usage of [Vincents wundervolle Visualization]() is recommended, as it has been developed in close proximity to DReaM, thus being optimized to provide an accurate representation. An examplary view on it can also be seen in use on this project's website https://driver-model.de. 
+The usage of [DReaM-Visualisation](https://github.com/vincentadamthefirst/OpenPassVisualization) is recommended, as it is a subpoject of DReaM, thus being optimized to provide an accurate representation. An examplary view on it can also be seen in use on this project's website https://driver-model.de. 
 
 TODO: example xml
 
