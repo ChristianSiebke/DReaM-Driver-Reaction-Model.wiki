@@ -60,6 +60,6 @@ The latter contains information about:
 
 
 
-Using further third-party software, such as [DReaM-Visualisation](), a Unity visualization of DReaM, the simulation's outputs can be used to generate a graphic representation of the results. DReaM-Visualisation was used to create the sample footage at https://driver-model.de/.
+Using further third-party software, such as [DReaM-Visualisation](https://github.com/vincentadamthefirst/OpenPassVisualization), a Unity visualization of DReaM, the simulation's outputs can be used to generate a graphic representation of the results. DReaM-Visualisation was used to create the sample footage at https://driver-model.de/.
 
 A more detailed overview on the `DReaMOutput.xml` and its contents can be found here: [Simulation Output](Simulation-Output)
