@@ -9,7 +9,7 @@ As the DReaM navigation module differs from the core framework's, some particula
 
 ### Route xml structure 
 
-The `Route` an agent will take is defined by one or multiple `Waypoint`s (see https://www.asam.net/static_downloads/ASAM_OpenSCENARIO_V1.2.0_Model_Documentation/modelDocumentation/).  DReaM  
+The `Route` an agent will take is defined by one or multiple `Waypoint`s. OpenSCENARIO defines multiple ways to define the position of these `Waypoint`s (see [openSCENARIO](https://www.asam.net/static_downloads/ASAM_OpenSCENARIO_V1.2.0_Model_Documentation/modelDocumentation/)).  DReaM supports the definition of LanePosition and RoadPosition. Unfortunatley, openPASS only supports RoadPosition. 
 
 #### Example
 
@@ -36,5 +36,3 @@ The `Route` an agent will take is defined by one or multiple `Waypoint`s (see ht
   </AssignRouteAction>
 </RoutingAction>
 ```
- 
-It is worth mentioning that OpenScenario offers a wide range of navigation options, e.g. defining multiple dynamic routing strategies or navigation via trajectories iststead of waypoints. However, a representation of the agents' navigation and route choices in the form of static routes and waypoints is clearly sufficient for the means of DReaM, they are not usable on the current version.
